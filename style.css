@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ddd;
+}
+
+header{ 
+    background-color: #111;
+    padding: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 100%;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #f3f3f3;
+    text-shadow: 1px 1px 10px yellow;
+    cursor: pointer;
+}
+
+header nav a {
+    text-decoration: none;
+    margin: 0.8rem;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 1.8rem;
+    color: #f3f3f3;
+    transition: color 0.3s ease-in-out;
+    transition: background-color 0.3s ease-in-out;
+}
+
+header nav a:hover {
+    background-color: #f3f3f3;
+    color: #222;
+
+}
+
+.section-animes {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 5rem;
+    background-color: #f3f3f3;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.container-animes {
+    display: grid;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 90%;
+    gap: 3rem;
+}
+
+.anime-card {
+    text-align: center;
+    background-color: white;
+    padding: 8rem;
+    max-width: 90%;
+}
+
+.anime-card h2 {
+    margin-bottom: 1.5rem;
+}
+
+
+.anime-card img {
+    margin-bottom: 1.5rem;
+}
+
+
+.anime-card p {
+    margin-bottom: 1.5rem;
+}
+
+.anime-card button {
+    border-radius: 10px;
+    padding: 0.8rem;
+}
+
+@media(max-width: 700px) {
+
+    header {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+     header a {
+        font-size: 8px
+    }
+
+
+    .container-animes {
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+        border-radius: 8px;
+        justify-content: center;
+        align-items: center;
+        max-width: 90%;
+        gap: 3rem;
+    }
+
+    .anime-card {
+        background-color: white;
+        padding: 8rem;
+        border-radius: 8px;
+        max-width: 100%;
+    }
+
+}
